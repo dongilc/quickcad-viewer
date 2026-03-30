@@ -1,0 +1,4 @@
+# conda install -c conda-forge pythonocc-core pyqt
+# pip install pyinstaller (for packaging)
+pythonocc-core
+pyqt5
